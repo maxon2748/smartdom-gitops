@@ -16,7 +16,7 @@ SLUG = os.environ.get("APP_SLUG", "230258-v19")
 PORT = int(os.environ.get("PORT", "8099"))
 THRESHOLD_C = float(os.environ.get("ALERT_THRESHOLD_C", "28"))
 VERSION = os.environ.get("APP_VERSION", "local")
-FEATURE = "readings-v2"
+FEATURE = "readings-v3"
 HUMIDITY_LIMIT = 75.0
 
 
