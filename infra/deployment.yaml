@@ -25,7 +25,7 @@ spec:
     spec:
       containers:
         - name: readings
-          image: ghcr.io/maxon2748/readings:bootstrap
+          image: ghcr.io/maxon2748/readings:a90dd121825c255be1cf5bd652a26a45af43b6db
           imagePullPolicy: IfNotPresent
           ports:
             - name: http
@@ -43,7 +43,7 @@ spec:
             - name: APP_SLUG
               value: 230258-v19
             - name: APP_VERSION
-              value: bootstrap
+              value: a90dd121825c255be1cf5bd652a26a45af43b6db
           readinessProbe:
             httpGet:
               path: /healthz
