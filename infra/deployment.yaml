@@ -10,7 +10,7 @@ metadata:
     org.bstu.variant: "19"
     org.bstu.student.slug: 230258-v19
 spec:
-  replicas: 3
+  replicas: 1
   selector:
     matchLabels:
       app: readings
